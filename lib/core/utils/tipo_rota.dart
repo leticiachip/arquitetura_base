@@ -1,0 +1,1 @@
+enum TipoRota { api, mock }
